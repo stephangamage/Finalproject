@@ -1,0 +1,8 @@
+district(district_id, district_name)
+stream(stream_id, stream_name)
+course(course_id, course_name)
+university(university_id, university_name)
+
+stream_course(stream_id, course_id)
+course_university(course_id, university_id)
+district_course(district_id, course_id, z_score)

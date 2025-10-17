@@ -1,0 +1,197 @@
+** universities
+
+University of Colombo
+University of Peradeniya
+University of Sri Jayewardenepura
+University of Kelaniya
+University of Moratuwa
+University of Jaffna
+University of Ruhuna
+Eastern University
+South Eastern University
+Rajarata University
+Sabaragamuwa University
+Wayamba University
+Uva Wellassa University
+University of the Visual & Performing Arts
+Gampaha Wickramarachchi University of Indigenous Medicine
+University of Vavuniya
+The Open University
+University of Colombo School of Computing
+Swami Vipulananda Institute of Aesthetic Studies
+Sripalee Campus, University of Colombo
+Trincomalee Campus of the Eastern University
+
+** streams
+
+Arts
+Commerce
+Biological Science
+Physical Science
+Engineering Technology
+Biosystems Technology
+Other
+
+** districts
+Ampara
+Anuradhapura
+Badulla
+Batticaloa
+Colombo
+Galle
+Gampaha
+Hambantota
+Jaffna
+Kalutara
+Kandy
+Kegalle
+Kilinochchi
+Kurunegala
+Mannar
+Matale
+Matara
+Monaragala
+Mullaitivu
+Nuwara Eliya
+Polonnaruwa
+Puttalam
+Ratnapura
+Trincomalee
+Vavuniya
+
+** courses
+
+>> Arts
+
+Arts
+Arts (SP)
+Arts (SAB)
+Communication Studies
+Peace and Conflict Resolution
+Islamic Studies
+Arabic Language
+Teaching English as a Second Language (TESL)
+Music, Dance, Drama & Theatre and Visual Arts offered by the University of the Visual and Performing Art
+Music, Dance and Art & Design offered by the University of Jaffna
+Music, Dance, Drama & Theatre and Visual & Technological Arts offered by the Swami Vipulananda Institute of Aesthetic Studies of the Eastern University
+Music offered by the University of Sri Jayewardenepura
+Social Work
+Arts - Information Technology
+
+>> Commerce
+Management
+Management (Public) Honours
+Real Estate Management and Valuation
+Commerce
+Management Studies (TV)
+Business Information Systems (Honours) (BIS)
+Accounting Information Systems
+Banking and Insurance
+
+>> Biological Science
+Medicine/Dental Surgery/Veterinary Science
+Agricultural Technology & Management
+Agriculture
+Food Science & Nutrition
+Food Science & Technology
+Ayurvedic Medicine and Surgery
+Unani Medicine and Surgery
+Siddha Medicine and Surgery
+Biological Science
+Applied Sciences (Biological Science)
+Health Promotion
+Nursing
+Pharmacy
+Medical Laboratory Sciences
+Radiography
+Physiotherapy
+Biochemistry & Molecular Biology
+Fisheries & Marine Sciences
+Environmental Conservation & Management
+Animal Science & Fisheries
+Food Production & Technology Management
+Agricultural Resource Management and Technology
+Agribusiness Management
+Green Technology
+Animal Production and Food Technology
+Export Agriculture
+Aquatic Resources Technology
+Occupational Therapy
+Optometry
+Applied Chemistry
+Indigenous Medicinal Resources
+Aquatic Bioresources
+Urban Bioresources
+Medical Imaging Technology
+
+>> Physical Science
+Engineering
+Engineering (EM) - Earth Resources Engineering
+Engineering (TM) - Textile & Apparel Engineering
+Transport Management & Logistics Engineering (TMLE)
+Physical Science
+Computer Science
+Applied Sciences (Physical Science)
+Industrial Statistics & Mathematical Finance
+Statistics & Operations Research
+Computing & Information Systems
+Physical Science - ICT
+Artificial Intelligence
+Electronics and Computer Science
+Data Science
+
+>> Engineering Technology
+Engineering Technology (ET)
+
+>> Biosystems Technology
+Biosystems Technology (BST)
+
+>> Other
+Information Technology (IT)
+Management and Information Technology (MIT)
+Quantity Surveying
+Surveying Science
+Town & Country Planning
+Architecture
+Fashion Design & Product Development
+Lanscape Architecture
+Design
+Law
+Facilities Management
+Management and Information Technology (SEUSL)
+Science and Technology
+Computer Science & Technology
+Entrepreneurship and Management
+Industrial Information Technology
+Mineral Resources and Technology
+Hospitality, Tourism and Events Management
+Physical Education
+Sports Science & Management
+Speech and Hearing Sciences
+Information Technology & Management
+Tourism & Hospitality Management
+Information Systems
+Translation Studies
+Film & Television Studies
+Project Management
+Information and Communication Technology (ICT)
+Software Engineering
+Food Business Management
+Marine and Fresh Water Sciences
+Business Science
+Financial Engineering
+Geographical Information Science
+Financial Mathematics and Industrial Statistics
+Human Resource Development
+Health Information and Communication Technology
+Health Tourism and Hospitality Management
+Biomedical Technology
+Indigenous Pharmaceutical Technology
+Yoga and Parapsychology
+Social Studies in Indigenous Knowledge
+Financial Economics
+English Language & Applied Linguistics
+Creative Music Technology and Production
+Plantation Management and Technology
+Primary Education
+

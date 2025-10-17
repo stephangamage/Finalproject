@@ -1,0 +1,9 @@
+SELECT u.university_name, c.course_name
+FROM university u
+JOIN university_course uc ON u.university_id = uc.university_id
+JOIN course c ON uc.course_id = c.course_id
+JOIN stream_course sc ON c.course_id = sc.course_id
+JOIN stream s ON sc.stream_id = s.stream_id
+JOIN district_course dc ON c.course_id = dc.course_id
+JOIN district d ON dc.district_id = d.district_id
+WHERE s.stream_name = ? AND d.district_name = ? AND dc.z_score <= ?;
